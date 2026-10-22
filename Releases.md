@@ -6,4 +6,35 @@
 Every download needs the data files from **your own copy** of Flashback (1992): OpenFlashback ships
 no game content. See [Installation](Installation) for which files to copy.
 
-No releases have been published yet.
+## Latest: [v0.1.0.1](https://github.com/dagrigorev/OpenFlashback/releases/tag/v0.1.0.1)
+
+Published 2026-10-22.
+
+| Download | Size |
+| --- | --- |
+| [openflashback-v0.1.0.1-linux-x64.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-linux-x64.tar.gz) | 1.4 MB |
+| [openflashback-v0.1.0.1-macos-universal.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-macos-universal.tar.gz) | 1 MB |
+| [openflashback-v0.1.0.1-windows-arm64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-arm64.zip) | 346 KB |
+| [openflashback-v0.1.0.1-windows-x64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-x64.zip) | 359 KB |
+| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/SHA256SUMS.txt) | 1 KB |
+
+## All releases
+
+| Version | Date | Downloads |
+| --- | --- | --- |
+| [v0.1.0.1](https://github.com/dagrigorev/OpenFlashback/releases/tag/v0.1.0.1) | 2026-10-22 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-linux-x64.tar.gz) · [macos-universal.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-macos-universal.tar.gz) · [windows-arm64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-arm64.zip) · [windows-x64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-x64.zip) |
+
+## Release notes
+
+### v0.1.0.1 (2026-10-22)
+
+OpenFlashback v0.1.0.1, built from caf48fc.
+
+**You need the data files from your own copy of Flashback (1992).** OpenFlashback ships no game content.
+See the [installation guide](https://github.com/dagrigorev/OpenFlashback/wiki/Installation).
+
+**Changes**
+
+- Initial commit: data readers, room viewer, CI and wiki (caf48fc)
+
+
