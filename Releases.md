@@ -6,25 +6,42 @@
 Every download needs the data files from **your own copy** of Flashback (1992): OpenFlashback ships
 no game content. See [Installation](Installation) for which files to copy.
 
-## Latest: [v0.1.0.1](https://github.com/dagrigorev/OpenFlashback/releases/tag/v0.1.0.1)
+## Latest: [v0.1.0.2](https://github.com/dagrigorev/OpenFlashback/releases/tag/v0.1.0.2)
 
-Published 2026-10-22.
+Published 2026-10-23.
 
 | Download | Size |
 | --- | --- |
-| [openflashback-v0.1.0.1-linux-x64.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-linux-x64.tar.gz) | 1.4 MB |
-| [openflashback-v0.1.0.1-macos-universal.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-macos-universal.tar.gz) | 1 MB |
-| [openflashback-v0.1.0.1-windows-arm64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-arm64.zip) | 346 KB |
-| [openflashback-v0.1.0.1-windows-x64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-x64.zip) | 359 KB |
-| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/SHA256SUMS.txt) | 1 KB |
+| [openflashback-v0.1.0.2-linux-x64.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-linux-x64.tar.gz) | 1.5 MB |
+| [openflashback-v0.1.0.2-macos-universal.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-macos-universal.tar.gz) | 1.3 MB |
+| [openflashback-v0.1.0.2-windows-arm64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-windows-arm64.zip) | 451 KB |
+| [openflashback-v0.1.0.2-windows-x64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-windows-x64.zip) | 470 KB |
+| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/SHA256SUMS.txt) | 1 KB |
 
 ## All releases
 
 | Version | Date | Downloads |
 | --- | --- | --- |
+| [v0.1.0.2](https://github.com/dagrigorev/OpenFlashback/releases/tag/v0.1.0.2) | 2026-10-23 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-linux-x64.tar.gz) · [macos-universal.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-macos-universal.tar.gz) · [windows-arm64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-windows-arm64.zip) · [windows-x64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.2/openflashback-v0.1.0.2-windows-x64.zip) |
 | [v0.1.0.1](https://github.com/dagrigorev/OpenFlashback/releases/tag/v0.1.0.1) | 2026-10-22 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-linux-x64.tar.gz) · [macos-universal.tar.gz](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-macos-universal.tar.gz) · [windows-arm64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-arm64.zip) · [windows-x64.zip](https://github.com/dagrigorev/OpenFlashback/releases/download/v0.1.0.1/openflashback-v0.1.0.1-windows-x64.zip) |
 
 ## Release notes
+
+### v0.1.0.2 (2026-10-23)
+
+OpenFlashback v0.1.0.2, built from 456d0ea.
+
+**You need the data files from your own copy of Flashback (1992).** OpenFlashback ships no game content.
+See the [installation guide](https://github.com/dagrigorev/OpenFlashback/wiki/Installation).
+
+**Changes since v0.1.0.1**
+
+- feat: cutscene music with the original AdLib instruments (456d0ea)
+- feat: cutscene captions and text in the game's font (9324350)
+- feat: play the polygon cutscenes; foreground layer over Conrad (7158c7c)
+- feat: read the object scripts (.obj) and follow Conrad's script (fff4126)
+- feat: Conrad moves with his original animations on the collision grid (d92ec2e)
+
 
 ### v0.1.0.1 (2026-10-22)
 
